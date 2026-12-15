@@ -56,8 +56,8 @@ export const catalog = [
     text: [
       'Поднимает сыпучий материал на заданную высоту ковшами на ленте или цепи. Применяется между участками с разным уровнем загрузки.',
     ],
-    image: '/images/conveyor-types/bucket-elevator.webp',
-    imageAlt: 'Модель вертикального ковшового элеватора с верхним приводом на белом фоне',
+    image: '/images/conveyor-types/bucket-elevator-new.webp',
+    imageAlt: 'Модель ковшового элеватора с нижней загрузкой слева и верхней выгрузкой с противоположной стороны',
     imageFit: 'contain',
     href: '/elevatory-kovshovye/',
   },
